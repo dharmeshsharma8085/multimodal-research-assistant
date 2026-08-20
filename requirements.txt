@@ -1,0 +1,41 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+
+# Mistral AI
+mistralai
+
+# Agent / Search Tools
+tavily-python
+requests
+
+# Web Scraping
+beautifulsoup4
+lxml
+
+# Web Application
+streamlit
+
+# Environment Variables
+python-dotenv
+
+# Output / Debugging
+rich
+
+# Data Validation
+pydantic
+
+# Async / Networking
+aiohttp
+httpx
+
+# Reliability / Retries
+tenacity
+
+# Data Handling
+pandas
+
+# Tokenization / Text Utilities
+tiktoken
